@@ -23,6 +23,9 @@
 #include <QFrame>
 #include <QVBoxLayout>
 #include <QLabel>
+#include <dimagebutton.h>
+
+DWIDGET_USE_NAMESPACE
 
 class BaseWidget : public QFrame
 {
@@ -45,6 +48,7 @@ private:
     QVBoxLayout* m_layout;
     QLabel* m_title;
     BorderWidget* m_borderWidget;
+    DImageButton* m_selectBtn;
 };
 
 #endif // BASEWIDGET_H
