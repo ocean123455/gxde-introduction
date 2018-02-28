@@ -19,6 +19,7 @@
 #ifndef WMMODEMODULE_H
 #define WMMODEMODULE_H
 
+#include "moduleinterface.h"
 #include "../widgets/basewidget.h"
 #include "../model.h"
 #include "../worker.h"
@@ -26,19 +27,20 @@
 #include <QFrame>
 #include <QHBoxLayout>
 
-class WMModeModule : public QFrame
+class WMModeModule : public ModuleInterface
 {
     Q_OBJECT
 public:
     explicit WMModeModule(QWidget *parent = nullptr);
+
+    void updateBigIcon() Q_DECL_OVERRIDE;
+    void updateSmaillIcon() Q_DECL_OVERRIDE;
 
 private Q_SLOTS:
     void onWMModeChanged(Model::WMType type);
 
 private:
     QHBoxLayout* m_layout;
-    Model* m_model;
-    Worker* m_worker;
     BaseWidget* m_efficientWidget;
     BaseWidget* m_fashionWidget;
 };
