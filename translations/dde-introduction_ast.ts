@@ -128,7 +128,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="269"/>
         <source>Please select desktop mode</source>
-        <translation type="unfinished"/>
+        <translation>Esbilla&apos;l mou d&apos;escritoriu</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.cpp" line="270"/>
